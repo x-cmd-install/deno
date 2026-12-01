@@ -14,14 +14,14 @@ x install deno
 
 ## Code insight
 
-Total: **1,308,579** lines of code across **8296** files in the top 5 languages.
+Total: **1,308,580** lines of code across **8296** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 574,605 | 28,934 | 53,356 | 1049 |
+| Rust | 574,620 | 28,936 | 53,356 | 1049 |
 | JavaScript | 296,960 | 20,246 | 12,400 | 1692 |
 | TypeScript | 243,093 | 83,412 | 28,479 | 3522 |
-| Json | 173,508 | 0 | 17 | 2022 |
+| Json | 173,494 | 0 | 17 | 2022 |
 | C | 11,612 | 130 | 520 | 11 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.9.8` (2026-10-21)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 109,046 · **Forks**: 6,664 · **Open issues**: 15,257 · **Contributors**: 1,205
+- **Stars**: 109,083 · **Forks**: 6,667 · **Open issues**: 15,258 · **Contributors**: 1,205
 
 ## Totals (cumulative)
 
-- **Releases**: 391 · **Merged PRs**: 16581 · **Open PRs**: 405 · **Closed issues**: 13890 · **Open issues**: 1367 · **Commits**: 17409
+- **Releases**: 391 · **Merged PRs**: 16586 · **Open PRs**: 407 · **Closed issues**: 13891 · **Open issues**: 1367 · **Commits**: 17414
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 7 | 61 | 3 | 53 | 12 |
-| last60d | 2026-10-01 | 1 | 30 | 133 | 12 | 113 | 25 |
-| 90d | 2026-09-01 | 2 | 53 | 190 | 26 | 178 | 70 |
-| last180d | 2026-06-03 | 11 | 900 | 355 | 387 | 464 | 954 |
-| 360d | 2025-12-05 | 40 | 2773 | 394 | 1032 | 587 | 3838 |
-| last720d | 2024-12-10 | 88 | 4542 | 405 | 2730 | 896 | 4548 |
+| 30d | 2026-11-01 | 0 | 12 | 63 | 3 | 53 | 17 |
+| last60d | 2026-10-02 | 1 | 32 | 131 | 11 | 113 | 30 |
+| 90d | 2026-09-02 | 2 | 57 | 190 | 26 | 178 | 75 |
+| last180d | 2026-06-04 | 10 | 871 | 356 | 381 | 464 | 959 |
+| 360d | 2025-12-06 | 40 | 2775 | 396 | 1032 | 587 | 3843 |
+| last720d | 2024-12-11 | 88 | 4539 | 407 | 2726 | 896 | 4544 |
 
 ## Release assets
 
@@ -126,18 +126,6 @@ Lowest-scoring checks:
 | [libdenort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-unknown-linux-gnu.zip) | 30.4 MiB | `native/linux/x64/glibc` |
 | [libdenort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum) | 105 B | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **85** distros on [repology.org](https://repology.org/project/deno). **24** are ✅ on the latest upstream release, **55** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.9.8` | ✅ latest |
-| Homebrew | `2.9.8` | ✅ latest |
-| Nix unstable | `2.9.8` | ✅ latest |
-| Alpine edge | `2.7.4` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.9.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `deno` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -147,4 +135,4 @@ Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:03:46Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:30:20Z._
