@@ -14,13 +14,13 @@ x install deno
 
 ## Code insight
 
-Total: **1,309,034** lines of code across **8302** files in the top 5 languages.
+Total: **1,309,119** lines of code across **8304** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 574,919 | 28,946 | 53,374 | 1049 |
+| Rust | 574,930 | 28,953 | 53,374 | 1049 |
 | JavaScript | 296,962 | 20,250 | 12,400 | 1692 |
-| TypeScript | 243,251 | 83,438 | 28,505 | 3528 |
+| TypeScript | 243,325 | 83,464 | 28,514 | 3530 |
 | Json | 173,489 | 0 | 17 | 2022 |
 | C | 11,612 | 130 | 520 | 11 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.9.8` (2026-10-21)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 109,127 · **Forks**: 6,722 · **Open issues**: 15,261 · **Contributors**: 1,205
+- **Stars**: 109,129 · **Forks**: 6,727 · **Open issues**: 15,267 · **Contributors**: 1,205
 
 ## Totals (cumulative)
 
-- **Releases**: 391 · **Merged PRs**: 16591 · **Open PRs**: 416 · **Closed issues**: 13887 · **Open issues**: 1374 · **Commits**: 17419
+- **Releases**: 391 · **Merged PRs**: 16593 · **Open PRs**: 415 · **Closed issues**: 13887 · **Open issues**: 1380 · **Commits**: 17421
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 16 | 67 | 2 | 58 | 22 |
-| last60d | 2026-10-05 | 1 | 34 | 133 | 9 | 114 | 35 |
-| 90d | 2026-09-05 | 2 | 61 | 199 | 25 | 179 | 80 |
-| last180d | 2026-06-07 | 10 | 771 | 360 | 355 | 468 | 964 |
-| 360d | 2025-12-09 | 40 | 2765 | 404 | 1024 | 593 | 3848 |
-| last720d | 2024-12-14 | 87 | 4531 | 416 | 2716 | 903 | 4531 |
+| 30d | 2026-11-05 | 0 | 18 | 66 | 2 | 57 | 24 |
+| last60d | 2026-10-06 | 1 | 35 | 129 | 9 | 115 | 37 |
+| 90d | 2026-09-06 | 2 | 63 | 198 | 25 | 181 | 82 |
+| last180d | 2026-06-08 | 10 | 761 | 357 | 354 | 471 | 966 |
+| 360d | 2025-12-10 | 40 | 2762 | 403 | 1020 | 598 | 3850 |
+| last720d | 2024-12-15 | 87 | 4533 | 415 | 2709 | 909 | 4532 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:57:52Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:34:57Z._
