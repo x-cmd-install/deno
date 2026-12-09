@@ -42,89 +42,89 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.9.8` (2026-10-21)
-- **Last commit**: 2026-12-08
+- **Latest**: `v2.9.9` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 109,160 · **Forks**: 6,809 · **Open issues**: 15,271 · **Contributors**: 1,206
+- **Stars**: 109,171 · **Forks**: 6,812 · **Open issues**: 15,278 · **Contributors**: 1,207
 
 ## Totals (cumulative)
 
-- **Releases**: 391 · **Merged PRs**: 16599 · **Open PRs**: 421 · **Closed issues**: 13888 · **Open issues**: 1383 · **Commits**: 17427
+- **Releases**: 392 · **Merged PRs**: 16603 · **Open PRs**: 426 · **Closed issues**: 13889 · **Open issues**: 1389 · **Commits**: 17430
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 24 | 66 | 2 | 52 | 31 |
-| last60d | 2026-10-09 | 1 | 40 | 130 | 9 | 106 | 43 |
-| 90d | 2026-09-09 | 2 | 66 | 192 | 24 | 174 | 70 |
-| last180d | 2026-06-11 | 10 | 707 | 357 | 330 | 468 | 828 |
-| 360d | 2025-12-13 | 39 | 2751 | 409 | 1008 | 598 | 3818 |
-| last720d | 2024-12-18 | 87 | 4519 | 421 | 2688 | 909 | 4525 |
+| 30d | 2026-11-09 | 1 | 27 | 69 | 2 | 55 | 34 |
+| last60d | 2026-10-10 | 2 | 43 | 131 | 7 | 110 | 46 |
+| 90d | 2026-09-10 | 3 | 69 | 197 | 24 | 179 | 73 |
+| last180d | 2026-06-12 | 10 | 703 | 361 | 326 | 471 | 831 |
+| 360d | 2025-12-14 | 40 | 2751 | 414 | 1005 | 604 | 3821 |
+| last720d | 2024-12-19 | 88 | 4519 | 426 | 2684 | 915 | 4523 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [deno-aarch64-apple-darwin.from-2.9.7.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.from-2.9.7.bsdiff) | 5.9 MiB | `native/darwin/arm64` |
-| [deno-aarch64-apple-darwin.from-2.9.7.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.from-2.9.7.bsdiff.sha256sum) | 110 B | `native/darwin/arm64` |
-| [deno-aarch64-apple-darwin.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.sha256sum) | 71 B | `native/darwin/arm64` |
-| [deno-aarch64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip) | 37.0 MiB | `native/darwin/arm64` |
-| [deno-aarch64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip.sha256sum) | 96 B | `native/darwin/arm64` |
-| [deno-aarch64-pc-windows-msvc.from-2.9.7.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.from-2.9.7.bsdiff) | 4.5 MiB | `native/win/arm64` |
-| [deno-aarch64-pc-windows-msvc.from-2.9.7.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.from-2.9.7.bsdiff.sha256sum) | 192 B | `native/win/arm64` |
-| [deno-aarch64-pc-windows-msvc.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.sha256sum) | 154 B | `native/win/arm64` |
-| [deno-aarch64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.zip) | 39.3 MiB | `native/win/arm64` |
-| [deno-aarch64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-pc-windows-msvc.zip.sha256sum) | 178 B | `native/win/arm64` |
-| [deno-aarch64-unknown-linux-gnu.from-2.9.7.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-unknown-linux-gnu.from-2.9.7.bsdiff) | 5.5 MiB | `native/linux/arm64/glibc` |
-| [deno-aarch64-unknown-linux-gnu.from-2.9.7.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-unknown-linux-gnu.from-2.9.7.bsdiff.sha256sum) | 115 B | `native/linux/arm64/glibc` |
-| [deno-aarch64-unknown-linux-gnu.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-unknown-linux-gnu.sha256sum) | 71 B | `native/linux/arm64/glibc` |
-| [deno-aarch64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-unknown-linux-gnu.zip) | 38.3 MiB | `native/linux/arm64/glibc` |
-| [deno-aarch64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-unknown-linux-gnu.zip.sha256sum) | 101 B | `native/linux/arm64/glibc` |
-| [deno-x86_64-apple-darwin.from-2.9.7.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.from-2.9.7.bsdiff) | 4.2 MiB | `native/darwin/x64` |
-| [deno-x86_64-apple-darwin.from-2.9.7.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.from-2.9.7.bsdiff.sha256sum) | 109 B | `native/darwin/x64` |
-| [deno-x86_64-apple-darwin.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.sha256sum) | 71 B | `native/darwin/x64` |
-| [deno-x86_64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.zip) | 40.8 MiB | `native/darwin/x64` |
-| [deno-x86_64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-apple-darwin.zip.sha256sum) | 95 B | `native/darwin/x64` |
-| [deno-x86_64-pc-windows-msvc.from-2.9.7.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.from-2.9.7.bsdiff) | 3.8 MiB | `native/win/x64` |
-| [deno-x86_64-pc-windows-msvc.from-2.9.7.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.from-2.9.7.bsdiff.sha256sum) | 191 B | `native/win/x64` |
-| [deno-x86_64-pc-windows-msvc.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.sha256sum) | 154 B | `native/win/x64` |
-| [deno-x86_64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip) | 40.9 MiB | `native/win/x64` |
-| [deno-x86_64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip.sha256sum) | 177 B | `native/win/x64` |
-| [deno-x86_64-unknown-linux-gnu.from-2.9.7.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.from-2.9.7.bsdiff) | 3.9 MiB | `native/linux/x64/glibc` |
-| [deno-x86_64-unknown-linux-gnu.from-2.9.7.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.from-2.9.7.bsdiff.sha256sum) | 114 B | `native/linux/x64/glibc` |
-| [deno-x86_64-unknown-linux-gnu.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.sha256sum) | 71 B | `native/linux/x64/glibc` |
-| [deno-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.zip) | 40.0 MiB | `native/linux/x64/glibc` |
-| [deno-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.zip.sha256sum) | 100 B | `native/linux/x64/glibc` |
-| [denort-aarch64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.8/denort-aarch64-apple-darwin.zip) | 27.7 MiB | `native/darwin/arm64` |
-| [denort-aarch64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/denort-aarch64-apple-darwin.zip.sha256sum) | 98 B | `native/darwin/arm64` |
-| [denort-aarch64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.8/denort-aarch64-pc-windows-msvc.zip) | 30.1 MiB | `native/win/arm64` |
-| [denort-aarch64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/denort-aarch64-pc-windows-msvc.zip.sha256sum) | 180 B | `native/win/arm64` |
-| [denort-aarch64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.8/denort-aarch64-unknown-linux-gnu.zip) | 33.0 MiB | `native/linux/arm64/glibc` |
-| [denort-aarch64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/denort-aarch64-unknown-linux-gnu.zip.sha256sum) | 103 B | `native/linux/arm64/glibc` |
-| [denort-x86_64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.8/denort-x86_64-apple-darwin.zip) | 30.6 MiB | `native/darwin/x64` |
-| [denort-x86_64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/denort-x86_64-apple-darwin.zip.sha256sum) | 97 B | `native/darwin/x64` |
-| [denort-x86_64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.8/denort-x86_64-pc-windows-msvc.zip) | 31.5 MiB | `native/win/x64` |
-| [denort-x86_64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/denort-x86_64-pc-windows-msvc.zip.sha256sum) | 179 B | `native/win/x64` |
-| [denort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.8/denort-x86_64-unknown-linux-gnu.zip) | 33.2 MiB | `native/linux/x64/glibc` |
-| [denort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/denort-x86_64-unknown-linux-gnu.zip.sha256sum) | 102 B | `native/linux/x64/glibc` |
-| [deno_src.tar.gz](https://github.com/denoland/deno/releases/download/v2.9.8/deno_src.tar.gz) | 35.3 MiB | `native/unknown` |
-| [lib.deno.d.ts](https://github.com/denoland/deno/releases/download/v2.9.8/lib.deno.d.ts) | 704.4 KiB | `other` |
-| [libdenort-aarch64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-aarch64-apple-darwin.zip) | 27.9 MiB | `native/darwin/arm64` |
-| [libdenort-aarch64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-aarch64-apple-darwin.zip.sha256sum) | 101 B | `native/darwin/arm64` |
-| [libdenort-aarch64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-aarch64-pc-windows-msvc.zip) | 30.3 MiB | `native/win/arm64` |
-| [libdenort-aarch64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-aarch64-pc-windows-msvc.zip.sha256sum) | 183 B | `native/win/arm64` |
-| [libdenort-aarch64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-aarch64-unknown-linux-gnu.zip) | 29.0 MiB | `native/linux/arm64/glibc` |
-| [libdenort-aarch64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-aarch64-unknown-linux-gnu.zip.sha256sum) | 106 B | `native/linux/arm64/glibc` |
-| [libdenort-x86_64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-apple-darwin.zip) | 30.8 MiB | `native/darwin/x64` |
-| [libdenort-x86_64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-apple-darwin.zip.sha256sum) | 100 B | `native/darwin/x64` |
-| [libdenort-x86_64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-pc-windows-msvc.zip) | 31.7 MiB | `native/win/x64` |
-| [libdenort-x86_64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-pc-windows-msvc.zip.sha256sum) | 182 B | `native/win/x64` |
-| [libdenort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-unknown-linux-gnu.zip) | 30.4 MiB | `native/linux/x64/glibc` |
-| [libdenort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.8/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum) | 105 B | `native/linux/x64/glibc` |
+| [deno-aarch64-apple-darwin.from-2.9.8.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.from-2.9.8.bsdiff) | 15.3 MiB | `native/darwin/arm64` |
+| [deno-aarch64-apple-darwin.from-2.9.8.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.from-2.9.8.bsdiff.sha256sum) | 110 B | `native/darwin/arm64` |
+| [deno-aarch64-apple-darwin.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.sha256sum) | 71 B | `native/darwin/arm64` |
+| [deno-aarch64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip) | 37.9 MiB | `native/darwin/arm64` |
+| [deno-aarch64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-apple-darwin.zip.sha256sum) | 96 B | `native/darwin/arm64` |
+| [deno-aarch64-pc-windows-msvc.from-2.9.8.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.from-2.9.8.bsdiff) | 13.6 MiB | `native/win/arm64` |
+| [deno-aarch64-pc-windows-msvc.from-2.9.8.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.from-2.9.8.bsdiff.sha256sum) | 192 B | `native/win/arm64` |
+| [deno-aarch64-pc-windows-msvc.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.sha256sum) | 154 B | `native/win/arm64` |
+| [deno-aarch64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.zip) | 40.2 MiB | `native/win/arm64` |
+| [deno-aarch64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-pc-windows-msvc.zip.sha256sum) | 178 B | `native/win/arm64` |
+| [deno-aarch64-unknown-linux-gnu.from-2.9.8.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.from-2.9.8.bsdiff) | 14.9 MiB | `native/linux/arm64/glibc` |
+| [deno-aarch64-unknown-linux-gnu.from-2.9.8.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.from-2.9.8.bsdiff.sha256sum) | 115 B | `native/linux/arm64/glibc` |
+| [deno-aarch64-unknown-linux-gnu.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.sha256sum) | 71 B | `native/linux/arm64/glibc` |
+| [deno-aarch64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip) | 39.1 MiB | `native/linux/arm64/glibc` |
+| [deno-aarch64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-aarch64-unknown-linux-gnu.zip.sha256sum) | 101 B | `native/linux/arm64/glibc` |
+| [deno-x86_64-apple-darwin.from-2.9.8.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.from-2.9.8.bsdiff) | 16.3 MiB | `native/darwin/x64` |
+| [deno-x86_64-apple-darwin.from-2.9.8.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.from-2.9.8.bsdiff.sha256sum) | 109 B | `native/darwin/x64` |
+| [deno-x86_64-apple-darwin.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.sha256sum) | 71 B | `native/darwin/x64` |
+| [deno-x86_64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip) | 42.2 MiB | `native/darwin/x64` |
+| [deno-x86_64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-apple-darwin.zip.sha256sum) | 95 B | `native/darwin/x64` |
+| [deno-x86_64-pc-windows-msvc.from-2.9.8.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.from-2.9.8.bsdiff) | 16.1 MiB | `native/win/x64` |
+| [deno-x86_64-pc-windows-msvc.from-2.9.8.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.from-2.9.8.bsdiff.sha256sum) | 191 B | `native/win/x64` |
+| [deno-x86_64-pc-windows-msvc.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.sha256sum) | 154 B | `native/win/x64` |
+| [deno-x86_64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip) | 42.3 MiB | `native/win/x64` |
+| [deno-x86_64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip.sha256sum) | 177 B | `native/win/x64` |
+| [deno-x86_64-unknown-linux-gnu.from-2.9.8.bsdiff](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.from-2.9.8.bsdiff) | 15.7 MiB | `native/linux/x64/glibc` |
+| [deno-x86_64-unknown-linux-gnu.from-2.9.8.bsdiff.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.from-2.9.8.bsdiff.sha256sum) | 114 B | `native/linux/x64/glibc` |
+| [deno-x86_64-unknown-linux-gnu.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.sha256sum) | 71 B | `native/linux/x64/glibc` |
+| [deno-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip) | 41.1 MiB | `native/linux/x64/glibc` |
+| [deno-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-unknown-linux-gnu.zip.sha256sum) | 100 B | `native/linux/x64/glibc` |
+| [denort-aarch64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.9/denort-aarch64-apple-darwin.zip) | 28.6 MiB | `native/darwin/arm64` |
+| [denort-aarch64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/denort-aarch64-apple-darwin.zip.sha256sum) | 98 B | `native/darwin/arm64` |
+| [denort-aarch64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.9/denort-aarch64-pc-windows-msvc.zip) | 30.9 MiB | `native/win/arm64` |
+| [denort-aarch64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/denort-aarch64-pc-windows-msvc.zip.sha256sum) | 180 B | `native/win/arm64` |
+| [denort-aarch64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.9/denort-aarch64-unknown-linux-gnu.zip) | 34.0 MiB | `native/linux/arm64/glibc` |
+| [denort-aarch64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/denort-aarch64-unknown-linux-gnu.zip.sha256sum) | 103 B | `native/linux/arm64/glibc` |
+| [denort-x86_64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.9/denort-x86_64-apple-darwin.zip) | 31.9 MiB | `native/darwin/x64` |
+| [denort-x86_64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/denort-x86_64-apple-darwin.zip.sha256sum) | 97 B | `native/darwin/x64` |
+| [denort-x86_64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.9/denort-x86_64-pc-windows-msvc.zip) | 32.8 MiB | `native/win/x64` |
+| [denort-x86_64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/denort-x86_64-pc-windows-msvc.zip.sha256sum) | 179 B | `native/win/x64` |
+| [denort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.9/denort-x86_64-unknown-linux-gnu.zip) | 34.4 MiB | `native/linux/x64/glibc` |
+| [denort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/denort-x86_64-unknown-linux-gnu.zip.sha256sum) | 102 B | `native/linux/x64/glibc` |
+| [deno_src.tar.gz](https://github.com/denoland/deno/releases/download/v2.9.9/deno_src.tar.gz) | 35.3 MiB | `native/unknown` |
+| [lib.deno.d.ts](https://github.com/denoland/deno/releases/download/v2.9.9/lib.deno.d.ts) | 704.4 KiB | `other` |
+| [libdenort-aarch64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-aarch64-apple-darwin.zip) | 28.8 MiB | `native/darwin/arm64` |
+| [libdenort-aarch64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-aarch64-apple-darwin.zip.sha256sum) | 101 B | `native/darwin/arm64` |
+| [libdenort-aarch64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-aarch64-pc-windows-msvc.zip) | 31.2 MiB | `native/win/arm64` |
+| [libdenort-aarch64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-aarch64-pc-windows-msvc.zip.sha256sum) | 183 B | `native/win/arm64` |
+| [libdenort-aarch64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-aarch64-unknown-linux-gnu.zip) | 29.8 MiB | `native/linux/arm64/glibc` |
+| [libdenort-aarch64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-aarch64-unknown-linux-gnu.zip.sha256sum) | 106 B | `native/linux/arm64/glibc` |
+| [libdenort-x86_64-apple-darwin.zip](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-apple-darwin.zip) | 32.2 MiB | `native/darwin/x64` |
+| [libdenort-x86_64-apple-darwin.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-apple-darwin.zip.sha256sum) | 100 B | `native/darwin/x64` |
+| [libdenort-x86_64-pc-windows-msvc.zip](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-pc-windows-msvc.zip) | 33.0 MiB | `native/win/x64` |
+| [libdenort-x86_64-pc-windows-msvc.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-pc-windows-msvc.zip.sha256sum) | 182 B | `native/win/x64` |
+| [libdenort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-unknown-linux-gnu.zip) | 31.5 MiB | `native/linux/x64/glibc` |
+| [libdenort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum) | 105 B | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -135,4 +135,4 @@ Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:58:23Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:13:33Z._
