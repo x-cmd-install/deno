@@ -48,22 +48,22 @@ x install deno
 
 ## 流行度
 
-- **Star**: 109,171 · **Fork**: 6,812 · **开放 issue**: 15,278 · **贡献者**: 1,207
+- **Star**: 109,165 · **Fork**: 6,663 · **开放 issue**: 15,279 · **贡献者**: 1,207
 
 ## 累计统计
 
-- **发布数**: 392 · **已合并 PR**: 16603 · **开放 PR**: 426 · **已关闭 issue**: 13889 · **开放 issue**: 1389 · **提交数**: 17430
+- **发布数**: 392 · **已合并 PR**: 16604 · **开放 PR**: 431 · **已关闭 issue**: 13889 · **开放 issue**: 1390 · **提交数**: 17431
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 27 | 69 | 2 | 55 | 34 |
-| last60d | 2026-10-10 | 2 | 43 | 131 | 7 | 110 | 46 |
-| 90d | 2026-09-10 | 3 | 69 | 197 | 24 | 179 | 73 |
-| last180d | 2026-06-12 | 10 | 703 | 361 | 326 | 471 | 831 |
-| 360d | 2025-12-14 | 40 | 2751 | 414 | 1005 | 604 | 3821 |
-| last720d | 2024-12-19 | 88 | 4519 | 426 | 2684 | 915 | 4523 |
+| 30d | 2026-11-10 | 1 | 28 | 71 | 2 | 52 | 35 |
+| last60d | 2026-10-11 | 2 | 44 | 136 | 7 | 107 | 47 |
+| 90d | 2026-09-11 | 3 | 70 | 199 | 24 | 179 | 74 |
+| last180d | 2026-06-13 | 10 | 698 | 366 | 323 | 470 | 832 |
+| 360d | 2025-12-15 | 40 | 2744 | 419 | 1004 | 604 | 3822 |
+| last720d | 2024-12-20 | 88 | 4515 | 431 | 2679 | 915 | 4519 |
 
 ## Release 资产
 
@@ -126,6 +126,17 @@ x install deno
 | [libdenort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-unknown-linux-gnu.zip) | 31.5 MiB | `native/linux/x64/glibc` |
 | [libdenort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.9/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum) | 105 B | `native/linux/x64/glibc` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/deno) 上共有 **89** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**76** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.9.9` | ✅ latest |
+| Homebrew | `2.9.9` | ✅ latest |
+| Nix unstable | `2.9.8` | ⚠️ outdated |
+| Alpine edge | `2.9.8` | ⚠️ outdated |
+
 ## 改进这些数据
 
 deno 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `deno` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -135,4 +146,4 @@ deno 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:13:34Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T14:25:38Z._
