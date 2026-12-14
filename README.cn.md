@@ -26,11 +26,11 @@ x install deno
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.1 / 10**
+总评分: **6 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 13/29 approved changesets -- score normalized to 4
+- **Code-Review** (2/10) — Found 7/30 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ x install deno
 
 ## 流行度
 
-- **Star**: 109,121 · **Fork**: 6,656 · **开放 issue**: 15,290 · **贡献者**: 1,207
+- **Star**: 109,124 · **Fork**: 6,660 · **开放 issue**: 15,300 · **贡献者**: 1,207
 
 ## 累计统计
 
-- **发布数**: 392 · **已合并 PR**: 16606 · **开放 PR**: 439 · **已关闭 issue**: 13889 · **开放 issue**: 1401 · **提交数**: 17433
+- **发布数**: 392 · **已合并 PR**: 16606 · **开放 PR**: 441 · **已关闭 issue**: 13889 · **开放 issue**: 1411 · **提交数**: 17433
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 29 | 75 | 2 | 59 | 32 |
-| last60d | 2026-10-14 | 2 | 46 | 135 | 7 | 115 | 45 |
-| 90d | 2026-09-14 | 3 | 70 | 198 | 22 | 181 | 68 |
-| last180d | 2026-06-16 | 10 | 672 | 368 | 313 | 471 | 720 |
-| 360d | 2025-12-18 | 39 | 2729 | 427 | 980 | 613 | 3804 |
-| last720d | 2024-12-23 | 88 | 4511 | 439 | 2671 | 925 | 4513 |
+| 30d | 2026-11-14 | 1 | 29 | 76 | 1 | 69 | 32 |
+| last60d | 2026-10-15 | 2 | 45 | 135 | 6 | 122 | 45 |
+| 90d | 2026-09-15 | 3 | 68 | 199 | 20 | 191 | 68 |
+| last180d | 2026-06-17 | 10 | 661 | 369 | 308 | 480 | 720 |
+| 360d | 2025-12-19 | 39 | 2717 | 429 | 975 | 622 | 3804 |
+| last720d | 2024-12-24 | 88 | 4509 | 441 | 2668 | 935 | 4510 |
 
 ## Release 资产
 
@@ -135,4 +135,4 @@ deno 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T13:27:04Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:04:00Z._
