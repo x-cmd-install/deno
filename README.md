@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.9.9` (2026-12-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-15
 - **Assets in release**: 56
 
 ## Popularity
 
-- **Stars**: 109,124 · **Forks**: 6,660 · **Open issues**: 15,300 · **Contributors**: 1,207
+- **Stars**: 109,132 · **Forks**: 6,639 · **Open issues**: 15,302 · **Contributors**: 1,207
 
 ## Totals (cumulative)
 
-- **Releases**: 392 · **Merged PRs**: 16606 · **Open PRs**: 441 · **Closed issues**: 13889 · **Open issues**: 1411 · **Commits**: 17433
+- **Releases**: 392 · **Merged PRs**: 16607 · **Open PRs**: 447 · **Closed issues**: 13890 · **Open issues**: 1412 · **Commits**: 17434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 29 | 76 | 1 | 69 | 32 |
-| last60d | 2026-10-15 | 2 | 45 | 135 | 6 | 122 | 45 |
-| 90d | 2026-09-15 | 3 | 68 | 199 | 20 | 191 | 68 |
-| last180d | 2026-06-17 | 10 | 661 | 369 | 308 | 480 | 720 |
-| 360d | 2025-12-19 | 39 | 2717 | 429 | 975 | 622 | 3804 |
-| last720d | 2024-12-24 | 88 | 4509 | 441 | 2668 | 935 | 4510 |
+| 30d | 2026-11-15 | 1 | 30 | 80 | 1 | 69 | 33 |
+| last60d | 2026-10-16 | 2 | 46 | 140 | 6 | 123 | 46 |
+| 90d | 2026-09-16 | 3 | 67 | 201 | 20 | 187 | 69 |
+| last180d | 2026-06-18 | 10 | 643 | 375 | 302 | 475 | 721 |
+| 360d | 2025-12-20 | 38 | 2716 | 435 | 972 | 623 | 3805 |
+| last720d | 2024-12-25 | 88 | 4509 | 447 | 2667 | 936 | 4510 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:03:59Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:29:48Z._
