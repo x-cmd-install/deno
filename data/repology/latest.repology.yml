@@ -1,9 +1,9 @@
 - repo: chromebrew
   srcname: deno
   visiblename: deno
-  version: 2.9.8
+  version: 2.9.9
   origversion: null
-  status: outdated
+  status: newest
   summary: A secure runtime for JavaScript and TypeScript
   licenses:
     - MIT
@@ -167,9 +167,9 @@
 - repo: chocolatey
   binname: deno
   visiblename: Deno
-  version: 2.9.8
+  version: 2.9.9
   origversion: null
-  status: outdated
+  status: newest
   summary: A secure runtime for JavaScript and TypeScript built with V8, Rust, and Tokio.
 - repo: exherbo
   subrepo: rust
@@ -188,7 +188,7 @@
   binname: deno
   visiblename: www/deno
   version: 2.9.8
-  origversion: 2.9.8_1
+  origversion: 2.9.8_2
   status: outdated
   summary: Secure JavaScript and TypeScript runtime
   maintainers:
@@ -198,9 +198,33 @@
 - repo: gentoo
   srcname: dev-lang/deno-bin
   visiblename: dev-lang/deno-bin
+  version: 2.9.9
+  origversion: null
+  status: newest
+  summary: Modern runtime for JavaScript and TypeScript
+  maintainers:
+    - ionen@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - Apache-2.0-with-LLVM-exceptions
+    - BSD-2
+    - BSD
+    - CC0-1.0
+    - ISC
+    - MPL-2.0
+    - openssl
+    - Unicode-3.0
+    - Unicode-DFS-2016
+    - ZLIB
+  categories:
+    - dev-lang
+- repo: gentoo
+  srcname: dev-lang/deno-bin
+  visiblename: dev-lang/deno-bin
   version: 2.9.8
   origversion: null
-  status: outdated
+  status: legacy
   summary: Modern runtime for JavaScript and TypeScript
   maintainers:
     - ionen@gentoo.org
@@ -238,7 +262,31 @@
   visiblename: dev-lang/deno-bin
   version: 2.9.8
   origversion: null
-  status: outdated
+  status: legacy
+  summary: Modern runtime for JavaScript and TypeScript
+  maintainers:
+    - ionen@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - Apache-2.0-with-LLVM-exceptions
+    - BSD-2
+    - BSD
+    - CC0-1.0
+    - ISC
+    - MPL-2.0
+    - openssl
+    - Unicode-3.0
+    - Unicode-DFS-2016
+    - ZLIB
+  categories:
+    - dev-lang
+- repo: liguros_develop
+  srcname: dev-lang/deno-bin
+  visiblename: dev-lang/deno-bin
+  version: 2.9.9
+  origversion: null
+  status: newest
   summary: Modern runtime for JavaScript and TypeScript
   maintainers:
     - ionen@gentoo.org
@@ -276,9 +324,9 @@
   srcname: deno
   binname: deno
   visiblename: deno
-  version: 2.9.8
-  origversion: 2.9.8-1
-  status: outdated
+  version: 2.9.9
+  origversion: 2.9.9-2
+  status: newest
   summary: A secure runtime for JavaScript and TypeScript
   licenses:
     - MIT
@@ -287,9 +335,9 @@
   srcname: deno
   binname: deno
   visiblename: deno
-  version: 2.9.8
-  origversion: 2.9.8-1
-  status: outdated
+  version: 2.9.9
+  origversion: 2.9.9-2
+  status: newest
   summary: A secure runtime for JavaScript and TypeScript
   licenses:
     - MIT
@@ -394,9 +442,9 @@
 - repo: slackbuilds
   srcname: development/deno
   visiblename: development/deno
-  version: 2.9.8
+  version: 2.9.9
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - fourtysixandtwo@sliderr.net
   categories:
@@ -451,6 +499,30 @@
     - licy183@github
 - repo: terra_rawhide
   srcname: rust-deno
+  binname: deno
+  visiblename: deno
+  version: 2.9.8
+  origversion: 2.9.8-1.fcrawhide
+  status: outdated
+  summary: Deno executable
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND ISC) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR BSL-1.0 OR MIT) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT) AND BSL-1.0 AND CC0-1.0 AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND OpenSSL) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-1-Clause) AND (MIT OR Apache-2.0 OR LGPL-2.1-or-later) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND MPL-2.0+ AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: rust-deno
+  binname: deno
+  visiblename: deno
+  version: 2.9.8
+  origversion: 2.9.8-1.fcrawhide
+  status: outdated
+  summary: Deno executable
+  licenses:
+    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND ISC) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR BSL-1.0 OR MIT) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT) AND BSL-1.0 AND CC0-1.0 AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND OpenSSL) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-1-Clause) AND (MIT OR Apache-2.0 OR LGPL-2.1-or-later) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND MPL-2.0+ AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: rust-deno
   binname: deno-bash-completion
   visiblename: deno-bash-completion
   version: 2.9.8
@@ -459,30 +531,6 @@
   summary: Bash completion for deno
   licenses:
     - MIT
-  categories:
-    - Unspecified
-- repo: terra_rawhide
-  srcname: rust-deno
-  binname: deno
-  visiblename: deno
-  version: 2.9.8
-  origversion: 2.9.8-1.fcrawhide
-  status: outdated
-  summary: Deno executable
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND ISC) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR BSL-1.0 OR MIT) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT) AND BSL-1.0 AND CC0-1.0 AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND OpenSSL) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-1-Clause) AND (MIT OR Apache-2.0 OR LGPL-2.1-or-later) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND MPL-2.0+ AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
-  categories:
-    - Unspecified
-- repo: terra_rawhide
-  srcname: rust-deno
-  binname: deno
-  visiblename: deno
-  version: 2.9.8
-  origversion: 2.9.8-1.fcrawhide
-  status: outdated
-  summary: Deno executable
-  licenses:
-    - ((Apache-2.0 OR MIT) AND BSD-3-Clause) AND ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND Apache-2.0 AND (Apache-2.0 AND ISC) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR BSL-1.0 OR MIT) AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND BSD-2-Clause AND (BSD-2-Clause OR Apache-2.0 OR MIT) AND BSD-3-Clause AND (BSD-3-Clause OR MIT) AND BSL-1.0 AND CC0-1.0 AND ISC AND (ISC AND (Apache-2.0 OR ISC)) AND (ISC AND (Apache-2.0 OR ISC) AND OpenSSL) AND MIT AND (MIT AND BSD-3-Clause) AND (MIT OR Apache-2.0) AND (MIT OR Apache-2.0 OR BSD-1-Clause) AND (MIT OR Apache-2.0 OR LGPL-2.1-or-later) AND (MIT OR Apache-2.0 OR Zlib) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND MPL-2.0+ AND Unicode-3.0 AND (Unlicense OR MIT) AND Zlib AND (Zlib OR Apache-2.0 OR MIT)
   categories:
     - Unspecified
 - repo: terra_rawhide
@@ -557,6 +605,44 @@
   origversion: null
   status: outdated
   summary: A modern JavaScript/TypeScript runtime built with V8, Rust, and Tokio
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: deno
+  visiblename: deno
+  version: 2.1.4
+  origversion: null
+  status: outdated
+  summary: Secure runtime for JavaScript and TypeScript
+  maintainers:
+    - hello+nixpkgs@j-k.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: deno
+  visiblename: deno
+  version: 1.44.3
+  origversion: null
+  status: outdated
+  summary: A secure runtime for JavaScript and TypeScript
+  maintainers:
+    - hello+nixpkgs@j-k.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: community
+  srcname: deno
+  binname: deno-bash-completion
+  visiblename: deno-bash-completion
+  version: 2.0.6
+  origversion: 2.0.6-r0
+  status: outdated
+  summary: Bash completions for deno
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - MIT
   vulnerable: true
 - repo: alpine_3_19
   subrepo: community
@@ -721,20 +807,6 @@
   origversion: 2.0.6-r0
   status: outdated
   summary: A modern runtime for JavaScript and TypeScript
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: community
-  srcname: deno
-  binname: deno-bash-completion
-  visiblename: deno-bash-completion
-  version: 2.0.6
-  origversion: 2.0.6-r0
-  status: outdated
-  summary: Bash completions for deno
   maintainers:
     - jakub@jirutka.cz
   licenses:
@@ -983,30 +1055,6 @@
     - MIT
   categories:
     - Development/Other
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: deno
-  visiblename: deno
-  version: 1.44.3
-  origversion: null
-  status: outdated
-  summary: A secure runtime for JavaScript and TypeScript
-  maintainers:
-    - hello+nixpkgs@j-k.io
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: deno
-  visiblename: deno
-  version: 2.1.4
-  origversion: null
-  status: outdated
-  summary: Secure runtime for JavaScript and TypeScript
-  maintainers:
-    - hello+nixpkgs@j-k.io
-  licenses:
-    - MIT
   vulnerable: true
 - repo: nix_stable_25_05
   srcname: deno
