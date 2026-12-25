@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6942577,
       "digest": "sha256:6c00faea41269df32ca6a24a7e110d7c54c23c0821589309b3ec56d907e62b2c",
-      "download_count": 236,
+      "download_count": 295,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:04Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.from-2.9.9.bsdiff"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:9f6ea45ef46516a4aade62d12db342bdac27934e462d42b6dabbce7975726e55",
-      "download_count": 240,
+      "download_count": 304,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:04Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.from-2.9.9.bsdiff.sha256sum"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 71,
       "digest": "sha256:924247cf46f163fd170d6e3a1ef6864a80b7df931a575ced5a23cca1fb7d5f90",
-      "download_count": 256,
+      "download_count": 344,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:04Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.sha256sum"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 39611127,
       "digest": "sha256:ca251cc3a3e5372d6e3e45fe897f618b85b810996d23397d5c07c2581e7d0b85",
-      "download_count": 9667,
+      "download_count": 14316,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:06Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:aacbbb9004d1fbdb1b3eda543f68c7da617d16d5917cf3df834054c6fa7e9bc8",
-      "download_count": 2068,
+      "download_count": 3348,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:04Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-apple-darwin.zip.sha256sum"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4235577,
       "digest": "sha256:5581f8a0b950be211c5680a18286162f0a2a4a81a16473c82b15131c6fbd07ea",
-      "download_count": 95,
+      "download_count": 124,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:41Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.from-2.9.9.bsdiff"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 192,
       "digest": "sha256:28d58ab3e8d150aac6e742b286dc0b5e5beb2169173e83a38604fe367dc2ab15",
-      "download_count": 79,
+      "download_count": 100,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:41Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.from-2.9.9.bsdiff.sha256sum"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 154,
       "digest": "sha256:2ec853750db03aeb8c034017340ea8a7f96e33ca285533071d56197ed1f69e43",
-      "download_count": 81,
+      "download_count": 101,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:41Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.sha256sum"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 41973695,
       "digest": "sha256:e596785f62cff5b634258f31b09bb13dc4ed5d545e8a6daad387d48821ca009f",
-      "download_count": 839,
+      "download_count": 1295,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:44Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 178,
       "digest": "sha256:705787e5cde7e95962b0f9db073ea2926c52e9f1fe3901453feaa4c167cff6c8",
-      "download_count": 249,
+      "download_count": 476,
       "created_at": "2026-12-22T13:31:41Z",
       "updated_at": "2026-12-22T13:31:41Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-pc-windows-msvc.zip.sha256sum"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 6335670,
       "digest": "sha256:41887b3cd72e4279ac745ff7ab4e803f94f87d63d10fa9561940eba27f786c55",
-      "download_count": 206,
+      "download_count": 231,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:44Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-unknown-linux-gnu.from-2.9.9.bsdiff"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 115,
       "digest": "sha256:bed79e079ce642be398b3b6406ed028005b95f7fb503de5ac39fe3e690cdb20a",
-      "download_count": 220,
+      "download_count": 257,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:43Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-unknown-linux-gnu.from-2.9.9.bsdiff.sha256sum"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 71,
       "digest": "sha256:70acb17f8d0de910abeecfc60ee3c6b344d9d91a36dcd6ac66fe3bcb8954b696",
-      "download_count": 241,
+      "download_count": 318,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:43Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-unknown-linux-gnu.sha256sum"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 40843093,
       "digest": "sha256:1bd35139f9c0834e9b79d251584109cbe645954262f6378de313dae527d98e2c",
-      "download_count": 12329,
+      "download_count": 20151,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:45Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-unknown-linux-gnu.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:f069e4f9dbc9e09a2fd4e171b8fdfb95999242e237bb3d306927bfbcf6e7a26d",
-      "download_count": 719,
+      "download_count": 1199,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:43Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-aarch64-unknown-linux-gnu.zip.sha256sum"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 5158232,
       "digest": "sha256:f23523da732948fb5c52fe35476c1d579294d1a6f38823811b54ce2c4776be08",
-      "download_count": 88,
+      "download_count": 104,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:29Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.from-2.9.9.bsdiff"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:0746bd6731bf705e7ac8290bb91752c036dd17b58ccba394f9ef2e5c38c6f998",
-      "download_count": 111,
+      "download_count": 137,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:28Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.from-2.9.9.bsdiff.sha256sum"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 71,
       "digest": "sha256:d76381094a68ad386363d1c6cc07fca67e97f51aeebe2e8951d23ab3de0a5685",
-      "download_count": 112,
+      "download_count": 142,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:28Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.sha256sum"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 44117220,
       "digest": "sha256:23cf3f22b41bed39eb3b417f75420125241a6813f82d2e13c582b3d7da54f26c",
-      "download_count": 1510,
+      "download_count": 2395,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:32Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 95,
       "digest": "sha256:9a2c317ccdbef36e6d818c8bebe8d19180196e93ff2439644fed32b2e6afe70a",
-      "download_count": 566,
+      "download_count": 970,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:28Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-apple-darwin.zip.sha256sum"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 4909655,
       "digest": "sha256:6a80c3eb91145627db4a73a1196c3088be18243274f74733ce5488b490c13c19",
-      "download_count": 69,
+      "download_count": 78,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:31Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.from-2.9.9.bsdiff"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 191,
       "digest": "sha256:7c1e0898c7bdf18fb7d18c56f46d3913aca6755584adc04ec68a4141276864f9",
-      "download_count": 75,
+      "download_count": 93,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:30Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.from-2.9.9.bsdiff.sha256sum"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 154,
       "digest": "sha256:2f75ebae9dc5eb2ac0af28edebdcb500fbf926a72695b7df348efb8f0817f70c",
-      "download_count": 110,
+      "download_count": 149,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:30Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.sha256sum"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 44231544,
       "digest": "sha256:a450f28de01bcad49005eb4a1963883e871c19a0a1f642292882e5d079f3482d",
-      "download_count": 76522,
+      "download_count": 117208,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:32Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 177,
       "digest": "sha256:fef0dd64ae2e3b28386e38e0c44016e02d629a677695b384b3d56745477a9d84",
-      "download_count": 12667,
+      "download_count": 20523,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:30Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-pc-windows-msvc.zip.sha256sum"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 4912490,
       "digest": "sha256:cd50442b149005d0f76ca958a0b1943116a982fd8907d5be2407017ed77ce0d3",
-      "download_count": 1813,
+      "download_count": 2178,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:49:57Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.from-2.9.9.bsdiff"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 114,
       "digest": "sha256:127d94f370a2c331b5113b6c0d3be5f750bd07aa87352b06b1febc2bf2d878a2",
-      "download_count": 1815,
+      "download_count": 2192,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:49:57Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.from-2.9.9.bsdiff.sha256sum"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 71,
       "digest": "sha256:41e7c7dd142a49b2d6373666f6c309f1cec1b1ea08df5ef9da648b920cdc27b4",
-      "download_count": 1847,
+      "download_count": 2239,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:49:57Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.sha256sum"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 43006120,
       "digest": "sha256:8ce63c0f2940d01c56d01c24669876398f2308ace98791f0648e882e09cb2b63",
-      "download_count": 104814,
+      "download_count": 169480,
       "created_at": "2026-12-22T13:49:57Z",
       "updated_at": "2026-12-22T13:49:59Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:552aadf60b7000e3f96e445d2d639853d9ae0b7b224d6c8c2f88c7eede085af6",
-      "download_count": 6372,
+      "download_count": 10109,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:49:57Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno-x86_64-unknown-linux-gnu.zip.sha256sum"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 29970946,
       "digest": "sha256:f9f6a66b3e4b9fd75dffbea786df8b5f087cf1702dd4ddf0c365b1c9c109efad",
-      "download_count": 71,
+      "download_count": 90,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:14Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-aarch64-apple-darwin.zip"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:f2c0ed819451523d431a398f60616a80aebb52466dff54a929b22e470e823cbe",
-      "download_count": 42,
+      "download_count": 51,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:04Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-aarch64-apple-darwin.zip.sha256sum"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 32444402,
       "digest": "sha256:fb79a5177abaab00ea000fbb5bf33f5ae4021b17e51bd6b6886c59328ad29fbf",
-      "download_count": 73,
+      "download_count": 87,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:43Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-aarch64-pc-windows-msvc.zip"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 180,
       "digest": "sha256:7e1acc20cf6300dbfe04021ee5348281a2e0a363ebbb79c8880ed31d5882aaf6",
-      "download_count": 45,
+      "download_count": 52,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:41Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-aarch64-pc-windows-msvc.zip.sha256sum"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 35607949,
       "digest": "sha256:25ebe11a7c85dc6f671f328892b5235caedf1ac9af6a0c84179bc443bb83dbcc",
-      "download_count": 60,
+      "download_count": 71,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:45Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-aarch64-unknown-linux-gnu.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:2417735a5eacb0931624681d1f371311af1248402a8a39ae7e23635c0a6965ea",
-      "download_count": 46,
+      "download_count": 52,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:43Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-aarch64-unknown-linux-gnu.zip.sha256sum"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 33488700,
       "digest": "sha256:b521181d994ee7ff34ee40b9bea2ac8469f42185d4d5b5da0b8d66c8aa3fcf7d",
-      "download_count": 73,
+      "download_count": 85,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:31Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-x86_64-apple-darwin.zip"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:7ae3af40277d57da764fbb22dc52c4ceadccd050dd331c485e866ea63e9b8238",
-      "download_count": 53,
+      "download_count": 61,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:28Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-x86_64-apple-darwin.zip.sha256sum"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 34394513,
       "digest": "sha256:018ebe83f58f6d8d28db780028574524e1e64818958acb08d684a26282d96dfc",
-      "download_count": 178,
+      "download_count": 233,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:32Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-x86_64-pc-windows-msvc.zip"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 179,
       "digest": "sha256:7149884e5bdbd66fdc4e757b58a8355113d0f394c8e472d44d7e275598f70388",
-      "download_count": 67,
+      "download_count": 77,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:30Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-x86_64-pc-windows-msvc.zip.sha256sum"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 36095992,
       "digest": "sha256:f035a12a71bd63115c248b59d1205727d8f88af3346a3b6b451d5019aaebe646",
-      "download_count": 90,
+      "download_count": 115,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:49:59Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-x86_64-unknown-linux-gnu.zip"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:1eb41dc7e44a10dee78559e16d8fdf8490e4d8ac602f1ff09fb0bc5f0101dc5d",
-      "download_count": 61,
+      "download_count": 74,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:49:57Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/denort-x86_64-unknown-linux-gnu.zip.sha256sum"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 36986715,
       "digest": "sha256:f8ab66f54dd4f559e97223da758146e2a6223adc69cefa340f2345db7d345110",
-      "download_count": 716,
+      "download_count": 1007,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:50:00Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/deno_src.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 721335,
       "digest": "sha256:d474c1436452815395b60b5913cc2687560e23159f15b2dcaccb6e4bff09b25a",
-      "download_count": 70,
+      "download_count": 78,
       "created_at": "2026-12-22T13:49:57Z",
       "updated_at": "2026-12-22T13:49:58Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/lib.deno.d.ts"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 30182317,
       "digest": "sha256:ebfad3bfda0f64b5dffc4ffe6f2baeff5b72c011ecb6afabc92d12398632506a",
-      "download_count": 52,
+      "download_count": 62,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:58Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-aarch64-apple-darwin.zip"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:c3ad633d3002571239f0a7823edeb0f6a03abc4d13fdb901a8b2ced938897138",
-      "download_count": 40,
+      "download_count": 48,
       "created_at": "2026-12-22T14:58:03Z",
       "updated_at": "2026-12-22T14:58:04Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-aarch64-apple-darwin.zip.sha256sum"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 32691756,
       "digest": "sha256:2bf97ae84ecbc5c39824d245fbd34a2a035c292ecc77ca5471cba1d60e2d91f5",
-      "download_count": 35,
+      "download_count": 42,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:43Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-aarch64-pc-windows-msvc.zip"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 183,
       "digest": "sha256:a7036e54068ef76c36a80bfe733972745c11475a0826e96c296d9a0eaf237a2a",
-      "download_count": 40,
+      "download_count": 46,
       "created_at": "2026-12-22T13:31:40Z",
       "updated_at": "2026-12-22T13:31:41Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-aarch64-pc-windows-msvc.zip.sha256sum"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 31237495,
       "digest": "sha256:893bbf41588ae888dbdd04072e6c272bdc47dcffe49f729710ce6b4e6146f735",
-      "download_count": 37,
+      "download_count": 43,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:44Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-aarch64-unknown-linux-gnu.zip"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:b3fa8385d2f39aab646fe71ba834b8998277e8efe73385ffa4dec397c42779c7",
-      "download_count": 44,
+      "download_count": 50,
       "created_at": "2026-12-22T12:53:42Z",
       "updated_at": "2026-12-22T12:53:43Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-aarch64-unknown-linux-gnu.zip.sha256sum"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 33723713,
       "digest": "sha256:4cef0233e32818c5ea757539fec1636de0569bbd5be9f19550c22a23ab5abda2",
-      "download_count": 66,
+      "download_count": 74,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:31Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-apple-darwin.zip"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:60c574591108dc7eafeef7b663a2f335ae2bdca93b0451ca16031cdd3f5e8ea3",
-      "download_count": 54,
+      "download_count": 61,
       "created_at": "2026-12-22T14:27:28Z",
       "updated_at": "2026-12-22T14:27:28Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-apple-darwin.zip.sha256sum"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 34628709,
       "digest": "sha256:77795c5475c658b8d105b8795d4cb6b4123d78821568c25614cd6efa236e27f8",
-      "download_count": 80,
+      "download_count": 99,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:32Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-pc-windows-msvc.zip"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 182,
       "digest": "sha256:337a0f13b5f0673c0dc2c0af6e5aa5ff0e709761b129c5f6bd478863ac347f1c",
-      "download_count": 61,
+      "download_count": 67,
       "created_at": "2026-12-22T13:18:30Z",
       "updated_at": "2026-12-22T13:18:30Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-pc-windows-msvc.zip.sha256sum"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 33007189,
       "digest": "sha256:a7e0787505ad53dc97c6f2a01c06aee13ba1a9d06d777d1d2cef03fafbc3e0ea",
-      "download_count": 56,
+      "download_count": 70,
       "created_at": "2026-12-22T13:49:57Z",
       "updated_at": "2026-12-22T13:49:59Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:c22ccadb487702a3b39bcc0a3db8c00bdffe083cec7137ff895f60176a6cf053",
-      "download_count": 66,
+      "download_count": 74,
       "created_at": "2026-12-22T13:49:56Z",
       "updated_at": "2026-12-22T13:49:57Z",
       "browser_download_url": "https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum"
@@ -2058,14 +2058,14 @@
   "body": "### 2.9.10 / 2026.12.22\r\n\r\n- feat(publish): run the jsr CLI for `deno publish` and `deno pack` (#37096)\r\n- fix(core): keep tick/immediate/timer info backing stores (#37405)\r\n- fix(ext/crypto): validate raw EC public keys on import (#37211)\r\n- fix(ext/http): make native response handles GC-owned (#37404)\r\n- fix(ext/node): ignore user-supplied cachedData in node:vm (#37410)\r\n- fix(ext/node): preserve onread user buffer window on resizable ArrayBuffer\r\n  (#37411)\r\n- fix(node/http): stop freed HTTP parser from delivering pipelined requests\r\n  (#37408)\r\n- fix: keep cache and lockfile keys stable across url 2.5.9 (#37409)\r\n- fix: track module provenance in the module map (#37406)",
   "reactions": {
     "url": "https://api.github.com/repos/denoland/deno/releases/492840249/reactions",
-    "total_count": 19,
-    "+1": 4,
+    "total_count": 22,
+    "+1": 5,
     "-1": 0,
     "laugh": 2,
-    "hooray": 7,
+    "hooray": 8,
     "confused": 0,
     "heart": 1,
     "rocket": 1,
-    "eyes": 4
+    "eyes": 5
   }
 }
