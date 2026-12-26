@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 109,081 · **Forks**: 6,651 · **Open issues**: 15,317 · **Contributors**: 1,208
+- **Stars**: 109,096 · **Forks**: 6,655 · **Open issues**: 15,320 · **Contributors**: 1,208
 
 ## Totals (cumulative)
 
-- **Releases**: 393 · **Merged PRs**: 16619 · **Open PRs**: 466 · **Closed issues**: 13891 · **Open issues**: 1426 · **Commits**: 17446
+- **Releases**: 393 · **Merged PRs**: 16619 · **Open PRs**: 475 · **Closed issues**: 13891 · **Open issues**: 1429 · **Commits**: 17446
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 38 | 86 | 2 | 69 | 47 |
-| last60d | 2026-10-26 | 2 | 46 | 144 | 5 | 124 | 52 |
-| 90d | 2026-09-26 | 3 | 70 | 209 | 14 | 186 | 77 |
-| last180d | 2026-06-28 | 10 | 561 | 379 | 235 | 464 | 626 |
-| 360d | 2025-12-30 | 38 | 2715 | 454 | 951 | 632 | 3814 |
-| last720d | 2025-01-04 | 89 | 4494 | 466 | 2634 | 944 | 4495 |
+| 30d | 2026-11-26 | 2 | 38 | 94 | 2 | 72 | 47 |
+| last60d | 2026-10-27 | 2 | 46 | 149 | 5 | 127 | 52 |
+| 90d | 2026-09-27 | 3 | 70 | 216 | 14 | 188 | 77 |
+| last180d | 2026-06-29 | 10 | 549 | 382 | 227 | 461 | 626 |
+| 360d | 2025-12-31 | 38 | 2714 | 463 | 949 | 633 | 3814 |
+| last720d | 2025-01-05 | 89 | 4494 | 475 | 2632 | 945 | 4495 |
 
 ## Release assets
 
@@ -135,4 +135,4 @@ Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:49:04Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:43:53Z._
