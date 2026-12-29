@@ -1,13 +1,37 @@
-- repo: spack
-  srcname: deno
-  visiblename: deno
-  version: 2.9.8
+- repo: chocolatey
+  binname: deno
+  visiblename: Deno
+  version: 2.9.10
   origversion: null
-  status: outdated
-  maintainers:
-    - fallback-mnt-spack@repology
+  status: newest
+  summary: A secure runtime for JavaScript and TypeScript built with V8, Rust, and Tokio.
+- repo: artix
+  subrepo: world
+  srcname: deno
+  binname: deno
+  visiblename: deno
+  version: 2.9.10
+  origversion: 2.9.10-1
+  status: newest
+  summary: A secure runtime for JavaScript and TypeScript
   licenses:
     - MIT
+- repo: chromebrew
+  srcname: deno
+  visiblename: deno
+  version: 2.9.10
+  origversion: null
+  status: newest
+  summary: A secure runtime for JavaScript and TypeScript
+  licenses:
+    - MIT
+- repo: crates_io
+  srcname: deno
+  visiblename: deno
+  version: 2.9.10
+  origversion: null
+  status: newest
+  summary: Provides the deno executable
 - repo: alpine_3_25
   subrepo: community
   srcname: deno
@@ -147,40 +171,6 @@
     - charlottedurand@aur
   licenses:
     - MIT
-- repo: artix
-  subrepo: world
-  srcname: deno
-  binname: deno
-  visiblename: deno
-  version: 2.9.10
-  origversion: 2.9.10-1
-  status: newest
-  summary: A secure runtime for JavaScript and TypeScript
-  licenses:
-    - MIT
-- repo: chocolatey
-  binname: deno
-  visiblename: Deno
-  version: 2.9.10
-  origversion: null
-  status: newest
-  summary: A secure runtime for JavaScript and TypeScript built with V8, Rust, and Tokio.
-- repo: chromebrew
-  srcname: deno
-  visiblename: deno
-  version: 2.9.10
-  origversion: null
-  status: newest
-  summary: A secure runtime for JavaScript and TypeScript
-  licenses:
-    - MIT
-- repo: crates_io
-  srcname: deno
-  visiblename: deno
-  version: 2.9.10
-  origversion: null
-  status: newest
-  summary: Provides the deno executable
 - repo: exherbo
   subrepo: rust
   srcname: dev-lang/deno-bin
@@ -487,6 +477,16 @@
     - MIT
   categories:
     - debug
+- repo: spack
+  srcname: deno
+  visiblename: deno
+  version: 2.9.8
+  origversion: null
+  status: outdated
+  maintainers:
+    - fallback-mnt-spack@repology
+  licenses:
+    - MIT
 - repo: termux
   srcname: deno
   binname: deno
@@ -593,6 +593,38 @@
     - charlottedurand@aur
   licenses:
     - MIT
+- repo: crates_io
+  srcname: deno_core
+  visiblename: deno_core
+  version: 0.415.0
+  origversion: null
+  status: outdated
+  summary: A modern JavaScript/TypeScript runtime built with V8, Rust, and Tokio
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: deno
+  visiblename: deno
+  version: 1.44.3
+  origversion: null
+  status: outdated
+  summary: A secure runtime for JavaScript and TypeScript
+  maintainers:
+    - hello+nixpkgs@j-k.io
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: deno
+  visiblename: deno
+  version: 2.1.4
+  origversion: null
+  status: outdated
+  summary: Secure runtime for JavaScript and TypeScript
+  maintainers:
+    - hello+nixpkgs@j-k.io
+  licenses:
+    - MIT
+  vulnerable: true
 - repo: alpine_3_19
   subrepo: community
   srcname: deno
@@ -1026,38 +1058,6 @@
   origversion: null
   status: outdated
   summary: A secure JavaScript/TypeScript runtime built with V8, Rust, and Tokio
-  vulnerable: true
-- repo: crates_io
-  srcname: deno_core
-  visiblename: deno_core
-  version: 0.415.0
-  origversion: null
-  status: outdated
-  summary: A modern JavaScript/TypeScript runtime built with V8, Rust, and Tokio
-  vulnerable: true
-- repo: nix_stable_24_05
-  srcname: deno
-  visiblename: deno
-  version: 1.44.3
-  origversion: null
-  status: outdated
-  summary: A secure runtime for JavaScript and TypeScript
-  maintainers:
-    - hello+nixpkgs@j-k.io
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: deno
-  visiblename: deno
-  version: 2.1.4
-  origversion: null
-  status: outdated
-  summary: Secure runtime for JavaScript and TypeScript
-  maintainers:
-    - hello+nixpkgs@j-k.io
-  licenses:
-    - MIT
   vulnerable: true
 - repo: nix_stable_25_05
   srcname: deno
