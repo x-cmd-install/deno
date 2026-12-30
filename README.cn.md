@@ -26,11 +26,11 @@ x install deno
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6 / 10**
+总评分: **6.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 8/30 approved changesets -- score normalized to 2
+- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ x install deno
 
 ## 流行度
 
-- **Star**: 109,145 · **Fork**: 6,669 · **开放 issue**: 15,325 · **贡献者**: 1,209
+- **Star**: 109,132 · **Fork**: 6,666 · **开放 issue**: 15,326 · **贡献者**: 1,208
 
 ## 累计统计
 
-- **发布数**: 393 · **已合并 PR**: 16623 · **开放 PR**: 484 · **已关闭 issue**: 13892 · **开放 issue**: 1433 · **提交数**: 17450
+- **发布数**: 393 · **已合并 PR**: 16623 · **开放 PR**: 490 · **已关闭 issue**: 13892 · **开放 issue**: 1434 · **提交数**: 17450
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 38 | 95 | 3 | 69 | 35 |
-| last60d | 2026-10-30 | 2 | 49 | 156 | 6 | 129 | 57 |
-| 90d | 2026-09-30 | 3 | 73 | 217 | 15 | 185 | 78 |
-| last180d | 2026-07-02 | 9 | 503 | 385 | 208 | 445 | 527 |
-| 360d | 2026-01-03 | 38 | 2713 | 472 | 946 | 636 | 3796 |
-| last720d | 2025-01-08 | 89 | 4482 | 484 | 2622 | 946 | 4487 |
+| 30d | 2026-11-30 | 2 | 33 | 99 | 3 | 70 | 35 |
+| last60d | 2026-10-31 | 2 | 47 | 156 | 6 | 123 | 57 |
+| 90d | 2026-10-01 | 3 | 71 | 221 | 15 | 183 | 78 |
+| last180d | 2026-07-03 | 9 | 491 | 390 | 202 | 443 | 527 |
+| 360d | 2026-01-04 | 38 | 2713 | 478 | 940 | 634 | 3796 |
+| last720d | 2025-01-09 | 89 | 4470 | 490 | 2618 | 946 | 4480 |
 
 ## Release 资产
 
@@ -126,17 +126,6 @@ x install deno
 | [libdenort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip) | 31.5 MiB | `native/linux/x64/glibc` |
 | [libdenort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum) | 105 B | `native/linux/x64/glibc` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/deno) 上共有 **91** 个发行版报告此项目。**26** 个 ✅ 已是最新上游版本，**58** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `2.9.10` | ✅ latest |
-| Homebrew | `2.9.10` | ✅ latest |
-| Nix unstable | `2.9.8` | ⚠️ outdated |
-| Alpine edge | `2.9.8` | ⚠️ outdated |
-
 ## 改进这些数据
 
 deno 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `deno` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -146,4 +135,4 @@ deno 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T06:58:55Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:12:09Z._

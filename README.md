@@ -26,11 +26,11 @@ Total: **1,302,001** lines of code across **8307** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6 / 10**
+Overall score: **6.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 8/30 approved changesets -- score normalized to 2
+- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 109,145 · **Forks**: 6,669 · **Open issues**: 15,325 · **Contributors**: 1,209
+- **Stars**: 109,132 · **Forks**: 6,666 · **Open issues**: 15,326 · **Contributors**: 1,208
 
 ## Totals (cumulative)
 
-- **Releases**: 393 · **Merged PRs**: 16623 · **Open PRs**: 484 · **Closed issues**: 13892 · **Open issues**: 1433 · **Commits**: 17450
+- **Releases**: 393 · **Merged PRs**: 16623 · **Open PRs**: 490 · **Closed issues**: 13892 · **Open issues**: 1434 · **Commits**: 17450
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 38 | 95 | 3 | 69 | 35 |
-| last60d | 2026-10-30 | 2 | 49 | 156 | 6 | 129 | 57 |
-| 90d | 2026-09-30 | 3 | 73 | 217 | 15 | 185 | 78 |
-| last180d | 2026-07-02 | 9 | 503 | 385 | 208 | 445 | 527 |
-| 360d | 2026-01-03 | 38 | 2713 | 472 | 946 | 636 | 3796 |
-| last720d | 2025-01-08 | 89 | 4482 | 484 | 2622 | 946 | 4487 |
+| 30d | 2026-11-30 | 2 | 33 | 99 | 3 | 70 | 35 |
+| last60d | 2026-10-31 | 2 | 47 | 156 | 6 | 123 | 57 |
+| 90d | 2026-10-01 | 3 | 71 | 221 | 15 | 183 | 78 |
+| last180d | 2026-07-03 | 9 | 491 | 390 | 202 | 443 | 527 |
+| 360d | 2026-01-04 | 38 | 2713 | 478 | 940 | 634 | 3796 |
+| last720d | 2025-01-09 | 89 | 4470 | 490 | 2618 | 946 | 4480 |
 
 ## Release assets
 
@@ -126,17 +126,6 @@ Lowest-scoring checks:
 | [libdenort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip) | 31.5 MiB | `native/linux/x64/glibc` |
 | [libdenort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum) | 105 B | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **91** distros on [repology.org](https://repology.org/project/deno). **26** are ✅ on the latest upstream release, **58** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.9.10` | ✅ latest |
-| Homebrew | `2.9.10` | ✅ latest |
-| Nix unstable | `2.9.8` | ⚠️ outdated |
-| Alpine edge | `2.9.8` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `deno` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -146,4 +135,4 @@ Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:58:54Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:12:08Z._
