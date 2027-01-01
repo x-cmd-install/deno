@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 109,138 · **Forks**: 6,668 · **Open issues**: 15,328 · **Contributors**: 1,208
+- **Stars**: 109,176 · **Forks**: 6,672 · **Open issues**: 15,329 · **Contributors**: 1,208
 
 ## Totals (cumulative)
 
-- **Releases**: 393 · **Merged PRs**: 16624 · **Open PRs**: 503 · **Closed issues**: 13892 · **Open issues**: 1436 · **Commits**: 17451
+- **Releases**: 393 · **Merged PRs**: 16624 · **Open PRs**: 508 · **Closed issues**: 13893 · **Open issues**: 1436 · **Commits**: 17451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 34 | 110 | 3 | 70 | 36 |
-| last60d | 2026-11-01 | 2 | 48 | 169 | 6 | 124 | 58 |
-| 90d | 2026-10-02 | 3 | 69 | 230 | 14 | 184 | 79 |
-| last180d | 2026-07-04 | 9 | 487 | 403 | 194 | 444 | 528 |
-| 360d | 2026-01-05 | 38 | 2710 | 491 | 939 | 636 | 3797 |
-| last720d | 2025-01-10 | 88 | 4465 | 503 | 2612 | 946 | 4475 |
+| 30d | 2026-12-02 | 2 | 28 | 110 | 3 | 68 | 36 |
+| last60d | 2026-11-02 | 2 | 48 | 173 | 6 | 123 | 58 |
+| 90d | 2026-10-03 | 3 | 69 | 233 | 14 | 183 | 79 |
+| last180d | 2026-07-05 | 9 | 478 | 407 | 191 | 444 | 528 |
+| 360d | 2026-01-06 | 37 | 2709 | 496 | 938 | 636 | 3797 |
+| last720d | 2025-01-11 | 88 | 4464 | 508 | 2610 | 946 | 4472 |
 
 ## Release assets
 
@@ -126,6 +126,17 @@ Lowest-scoring checks:
 | [libdenort-x86_64-unknown-linux-gnu.zip](https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip) | 31.5 MiB | `native/linux/x64/glibc` |
 | [libdenort-x86_64-unknown-linux-gnu.zip.sha256sum](https://github.com/denoland/deno/releases/download/v2.9.10/libdenort-x86_64-unknown-linux-gnu.zip.sha256sum) | 105 B | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **89** distros on [repology.org](https://repology.org/project/deno). **27** are ✅ on the latest upstream release, **57** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.9.10` | ✅ latest |
+| Homebrew | `2.9.10` | ✅ latest |
+| Nix unstable | `2.9.8` | ⚠️ outdated |
+| Alpine edge | `2.9.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `deno` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -135,4 +146,4 @@ Install metadata for deno lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:15:22Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:39:24Z._
